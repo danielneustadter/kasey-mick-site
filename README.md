@@ -1,5 +1,7 @@
 # Kasey Mick — Resume Site
 
+**Live:** https://kasey-mick.pages.dev
+
 A fast, zero-build static resume site for Kasey Mick — Automation Analyst at
 Applied Fiber and Industrial & Systems Engineering student at the University
 of Florida.
